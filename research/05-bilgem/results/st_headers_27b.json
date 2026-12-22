@@ -1,0 +1,218 @@
+{
+ "repo": "BILGEM-AI/Bilge-gemma3-27b-translate",
+ "revision": "e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103",
+ "files": {
+  "model-00001-of-00012.safetensors": {
+   "size": 4933291368,
+   "lfs_sha256": "93bac08f0fb53fe781eba750dcd05e20adf22bd711a901442fb7050708114717",
+   "header_bytes": 3936,
+   "metadata": {
+    "format": "pt"
+   },
+   "tensors": 30,
+   "dtypes": {
+    "BF16": 30
+   },
+   "first_offset_zero": true,
+   "gaps_or_overlaps": [],
+   "shape_dtype_mismatch": [],
+   "data_end": 4933291368,
+   "trailing_bytes": 0
+  },
+  "model-00002-of-00012.safetensors": {
+   "size": 4954792944,
+   "lfs_sha256": "5cd88c65caf50b701944e9fe0f7883404242c97681ae5456273861e3a25f4d09",
+   "header_bytes": 10216,
+   "metadata": {
+    "format": "pt"
+   },
+   "tensors": 78,
+   "dtypes": {
+    "BF16": 78
+   },
+   "first_offset_zero": true,
+   "gaps_or_overlaps": [],
+   "shape_dtype_mismatch": [],
+   "data_end": 4954792944,
+   "trailing_bytes": 0
+  },
+  "model-00003-of-00012.safetensors": {
+   "size": 4954792984,
+   "lfs_sha256": "c9f025b575814e6a26ebfb6ccce3b2fae31ef4457b223edb0c6f534b5d62d3ab",
+   "header_bytes": 10256,
+   "metadata": {
+    "format": "pt"
+   },
+   "tensors": 78,
+   "dtypes": {
+    "BF16": 78
+   },
+   "first_offset_zero": true,
+   "gaps_or_overlaps": [],
+   "shape_dtype_mismatch": [],
+   "data_end": 4954792984,
+   "trailing_bytes": 0
+  },
+  "model-00004-of-00012.safetensors": {
+   "size": 4954793016,
+   "lfs_sha256": "2478ffaa83c1f79fd6f6f5dbfc3c021da14eba0d257631c77ac238a02d089d56",
+   "header_bytes": 10288,
+   "metadata": {
+    "format": "pt"
+   },
+   "tensors": 78,
+   "dtypes": {
+    "BF16": 78
+   },
+   "first_offset_zero": true,
+   "gaps_or_overlaps": [],
+   "shape_dtype_mismatch": [],
+   "data_end": 4954793016,
+   "trailing_bytes": 0
+  },
+  "model-00005-of-00012.safetensors": {
+   "size": 4954793016,
+   "lfs_sha256": "2b2b73be7268852262ee70045fda9055b9a9cbbd8297d5d4a8e25397df6396e4",
+   "header_bytes": 10288,
+   "metadata": {
+    "format": "pt"
+   },
+   "tensors": 78,
+   "dtypes": {
+    "BF16": 78
+   },
+   "first_offset_zero": true,
+   "gaps_or_overlaps": [],
+   "shape_dtype_mismatch": [],
+   "data_end": 4954793016,
+   "trailing_bytes": 0
+  },
+  "model-00006-of-00012.safetensors": {
+   "size": 4954793016,
+   "lfs_sha256": "d563ea29d8b85358f285c37c6a9a06fd4dc5ee6284c5ba85c3f19c4656d2e195",
+   "header_bytes": 10288,
+   "metadata": {
+    "format": "pt"
+   },
+   "tensors": 78,
+   "dtypes": {
+    "BF16": 78
+   },
+   "first_offset_zero": true,
+   "gaps_or_overlaps": [],
+   "shape_dtype_mismatch": [],
+   "data_end": 4954793016,
+   "trailing_bytes": 0
+  },
+  "model-00007-of-00012.safetensors": {
+   "size": 4954793016,
+   "lfs_sha256": "8ca68a3488176a443d17a31eaaf4664455f0bc34f21a3b0a09488ff2237bfb3e",
+   "header_bytes": 10288,
+   "metadata": {
+    "format": "pt"
+   },
+   "tensors": 78,
+   "dtypes": {
+    "BF16": 78
+   },
+   "first_offset_zero": true,
+   "gaps_or_overlaps": [],
+   "shape_dtype_mismatch": [],
+   "data_end": 4954793016,
+   "trailing_bytes": 0
+  },
+  "model-00008-of-00012.safetensors": {
+   "size": 4954793016,
+   "lfs_sha256": "e4f070bcf40c85749b9ec6e5680d80f0846ef79ad8f83e87df914178a725c097",
+   "header_bytes": 10288,
+   "metadata": {
+    "format": "pt"
+   },
+   "tensors": 78,
+   "dtypes": {
+    "BF16": 78
+   },
+   "first_offset_zero": true,
+   "gaps_or_overlaps": [],
+   "shape_dtype_mismatch": [],
+   "data_end": 4954793016,
+   "trailing_bytes": 0
+  },
+  "model-00009-of-00012.safetensors": {
+   "size": 4954793016,
+   "lfs_sha256": "76d87febd32a996067685f81ee01102037812e4241dd268e1080f435359c0abd",
+   "header_bytes": 10288,
+   "metadata": {
+    "format": "pt"
+   },
+   "tensors": 78,
+   "dtypes": {
+    "BF16": 78
+   },
+   "first_offset_zero": true,
+   "gaps_or_overlaps": [],
+   "shape_dtype_mismatch": [],
+   "data_end": 4954793016,
+   "trailing_bytes": 0
+  },
+  "model-00010-of-00012.safetensors": {
+   "size": 4954793016,
+   "lfs_sha256": "6f962f0b595b559559164f22a5801739d7eab35b5b0baff499f766ec9be63f01",
+   "header_bytes": 10288,
+   "metadata": {
+    "format": "pt"
+   },
+   "tensors": 78,
+   "dtypes": {
+    "BF16": 78
+   },
+   "first_offset_zero": true,
+   "gaps_or_overlaps": [],
+   "shape_dtype_mismatch": [],
+   "data_end": 4954793016,
+   "trailing_bytes": 0
+  },
+  "model-00011-of-00012.safetensors": {
+   "size": 4997942528,
+   "lfs_sha256": "0e437474a6e9848c9e983d16def8c0f7121cd471f2c2b5bd889290c9609edabe",
+   "header_bytes": 45560,
+   "metadata": {
+    "format": "pt"
+   },
+   "tensors": 334,
+   "dtypes": {
+    "BF16": 334
+   },
+   "first_offset_zero": true,
+   "gaps_or_overlaps": [],
+   "shape_dtype_mismatch": [],
+   "data_end": 4997942528,
+   "trailing_bytes": 0
+  },
+  "model-00012-of-00012.safetensors": {
+   "size": 340609032,
+   "lfs_sha256": "c489772301ab06efff00e6213fc42bf4705c3df0a530bc416e5db096a9729c97",
+   "header_bytes": 24608,
+   "metadata": {
+    "format": "pt"
+   },
+   "tensors": 181,
+   "dtypes": {
+    "BF16": 181
+   },
+   "first_offset_zero": true,
+   "gaps_or_overlaps": [],
+   "shape_dtype_mismatch": [],
+   "data_end": 340609032,
+   "trailing_bytes": 0
+  }
+ },
+ "index_check": {
+  "index_tensors": 1247,
+  "header_tensors": 1247,
+  "only_in_index": [],
+  "only_in_headers": [],
+  "wrong_file": []
+ },
+ "total_tensors": 1247
+}

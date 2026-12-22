@@ -1,0 +1,1447 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:4cdc5f9a-ddac-55ea-956c-baa37a07d405",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-10T12:55:59Z",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "name": "sec02-build_bom.py",
+     "version": "1"
+    }
+   ]
+  },
+  "component": {
+   "type": "application",
+   "bom-ref": "cpu-model-set",
+   "name": "CPU model seti (12 GGUF)",
+   "version": "2026-12-10"
+  }
+ },
+ "components": [
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "gguf:unsloth/Qwen3.5-0.8B-GGUF@6ab461498e2023f6e3c1baea90a8f0fe38ab64d0/Qwen3.5-0.8B-Q4_K_M.gguf",
+   "group": "unsloth",
+   "name": "Qwen3.5-0.8B-Q4_K_M.gguf",
+   "version": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+   "publisher": "Unsloth",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-0.8B/blob/main/LICENSE"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/unsloth/Qwen3.5-0.8B-GGUF@6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF/resolve/6ab461498e2023f6e3c1baea90a8f0fe38ab64d0/Qwen3.5-0.8B-Q4_K_M.gguf",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+      }
+     ]
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF/blob/6ab461498e2023f6e3c1baea90a8f0fe38ab64d0/README.md"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "architectureFamily": "qwen35",
+     "modelArchitecture": "qwen35 0.8B GGUF Q4_K_M"
+    }
+   },
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "bom-ref": "base:Qwen/Qwen3.5-0.8B#for:Qwen3.5-0.8B-Q4_K_M.gguf",
+      "group": "Qwen",
+      "name": "Qwen3.5-0.8B",
+      "purl": "pkg:huggingface/Qwen/Qwen3.5-0.8B",
+      "externalReferences": [
+       {
+        "type": "website",
+        "url": "https://huggingface.co/Qwen/Qwen3.5-0.8B"
+       }
+      ],
+      "properties": [
+       {
+        "name": "sec02:revision_sabit",
+        "value": "hayir"
+       }
+      ]
+     }
+    ]
+   },
+   "properties": [
+    {
+     "name": "sec02:boyut_byte",
+     "value": "532517120"
+    },
+    {
+     "name": "sec02:format",
+     "value": "GGUF v3"
+    },
+    {
+     "name": "sec02:quantization",
+     "value": "Q4_K_M"
+    },
+    {
+     "name": "sec02:gguf_file_type",
+     "value": "15"
+    },
+    {
+     "name": "sec02:tensor_sayisi",
+     "value": "320"
+    },
+    {
+     "name": "sec02:chat_template_sha256",
+     "value": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67"
+    },
+    {
+     "name": "sec02:quantized_by",
+     "value": "Unsloth"
+    },
+    {
+     "name": "sec02:gguf_base_model_beyani",
+     "value": "Qwen/Qwen3.5-0.8B"
+    },
+    {
+     "name": "sec02:kart_base_model_beyani",
+     "value": "Qwen/Qwen3.5-0.8B"
+    },
+    {
+     "name": "sec02:hf_gated",
+     "value": "False"
+    },
+    {
+     "name": "sec02:koken_sorunu",
+     "value": "Köken modelinin revision'ı (commit) hiçbir yerde sabitlenmemiş"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "gguf:unsloth/Qwen3.5-2B-GGUF@f6d5376be1edb4d416d56da11e5397a961aca8ae/Qwen3.5-2B-Q4_K_M.gguf",
+   "group": "unsloth",
+   "name": "Qwen3.5-2B-Q4_K_M.gguf",
+   "version": "f6d5376be1edb4d416d56da11e5397a961aca8ae",
+   "publisher": "Unsloth",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-2B/blob/main/LICENSE"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/unsloth/Qwen3.5-2B-GGUF@f6d5376be1edb4d416d56da11e5397a961aca8ae",
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/resolve/f6d5376be1edb4d416d56da11e5397a961aca8ae/Qwen3.5-2B-Q4_K_M.gguf",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223"
+      }
+     ]
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/blob/f6d5376be1edb4d416d56da11e5397a961aca8ae/README.md"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "architectureFamily": "qwen35",
+     "modelArchitecture": "qwen35 2B GGUF Q4_K_M"
+    }
+   },
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "bom-ref": "base:Qwen/Qwen3.5-2B#for:Qwen3.5-2B-Q4_K_M.gguf",
+      "group": "Qwen",
+      "name": "Qwen3.5-2B",
+      "purl": "pkg:huggingface/Qwen/Qwen3.5-2B",
+      "externalReferences": [
+       {
+        "type": "website",
+        "url": "https://huggingface.co/Qwen/Qwen3.5-2B"
+       }
+      ],
+      "properties": [
+       {
+        "name": "sec02:revision_sabit",
+        "value": "hayir"
+       }
+      ]
+     }
+    ]
+   },
+   "properties": [
+    {
+     "name": "sec02:boyut_byte",
+     "value": "1280835840"
+    },
+    {
+     "name": "sec02:format",
+     "value": "GGUF v3"
+    },
+    {
+     "name": "sec02:quantization",
+     "value": "Q4_K_M"
+    },
+    {
+     "name": "sec02:gguf_file_type",
+     "value": "15"
+    },
+    {
+     "name": "sec02:tensor_sayisi",
+     "value": "320"
+    },
+    {
+     "name": "sec02:chat_template_sha256",
+     "value": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67"
+    },
+    {
+     "name": "sec02:quantized_by",
+     "value": "Unsloth"
+    },
+    {
+     "name": "sec02:gguf_base_model_beyani",
+     "value": "Qwen/Qwen3.5-2B"
+    },
+    {
+     "name": "sec02:kart_base_model_beyani",
+     "value": "Qwen/Qwen3.5-2B"
+    },
+    {
+     "name": "sec02:hf_gated",
+     "value": "False"
+    },
+    {
+     "name": "sec02:koken_sorunu",
+     "value": "Köken modelinin revision'ı (commit) hiçbir yerde sabitlenmemiş"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "gguf:unsloth/Qwen3.5-4B-GGUF@e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q4_K_M.gguf",
+   "group": "unsloth",
+   "name": "Qwen3.5-4B-Q4_K_M.gguf",
+   "version": "e87f176479d0855a907a41277aca2f8ee7a09523",
+   "publisher": "Unsloth",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-4B/blob/main/LICENSE"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/unsloth/Qwen3.5-4B-GGUF@e87f176479d0855a907a41277aca2f8ee7a09523",
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q4_K_M.gguf",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4"
+      }
+     ]
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/blob/e87f176479d0855a907a41277aca2f8ee7a09523/README.md"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "architectureFamily": "qwen35",
+     "modelArchitecture": "qwen35 4B GGUF Q4_K_M"
+    }
+   },
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "bom-ref": "base:Qwen/Qwen3.5-4B#for:Qwen3.5-4B-Q4_K_M.gguf",
+      "group": "Qwen",
+      "name": "Qwen3.5-4B",
+      "purl": "pkg:huggingface/Qwen/Qwen3.5-4B",
+      "externalReferences": [
+       {
+        "type": "website",
+        "url": "https://huggingface.co/Qwen/Qwen3.5-4B"
+       }
+      ],
+      "properties": [
+       {
+        "name": "sec02:revision_sabit",
+        "value": "hayir"
+       }
+      ]
+     }
+    ]
+   },
+   "properties": [
+    {
+     "name": "sec02:boyut_byte",
+     "value": "2740937888"
+    },
+    {
+     "name": "sec02:format",
+     "value": "GGUF v3"
+    },
+    {
+     "name": "sec02:quantization",
+     "value": "Q4_K_M"
+    },
+    {
+     "name": "sec02:gguf_file_type",
+     "value": "15"
+    },
+    {
+     "name": "sec02:tensor_sayisi",
+     "value": "426"
+    },
+    {
+     "name": "sec02:chat_template_sha256",
+     "value": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67"
+    },
+    {
+     "name": "sec02:quantized_by",
+     "value": "Unsloth"
+    },
+    {
+     "name": "sec02:gguf_base_model_beyani",
+     "value": "Qwen/Qwen3.5-4B"
+    },
+    {
+     "name": "sec02:kart_base_model_beyani",
+     "value": "Qwen/Qwen3.5-4B"
+    },
+    {
+     "name": "sec02:hf_gated",
+     "value": "False"
+    },
+    {
+     "name": "sec02:koken_sorunu",
+     "value": "Köken modelinin revision'ı (commit) hiçbir yerde sabitlenmemiş"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "gguf:unsloth/gemma-4-E2B-it-GGUF@0314792d7f1f7e229411f620751375812bb9faf2/gemma-4-E2B-it-Q4_K_M.gguf",
+   "group": "unsloth",
+   "name": "gemma-4-E2B-it-Q4_K_M.gguf",
+   "version": "0314792d7f1f7e229411f620751375812bb9faf2",
+   "publisher": "Unsloth",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "740185b21d22ceb83a11c3aa62ad5842ef32c70f6096d756bbee85a1e4ec34b8"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0",
+      "url": "https://ai.google.dev/gemma/docs/gemma_4_license"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/unsloth/gemma-4-E2B-it-GGUF@0314792d7f1f7e229411f620751375812bb9faf2",
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF/resolve/0314792d7f1f7e229411f620751375812bb9faf2/gemma-4-E2B-it-Q4_K_M.gguf",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "740185b21d22ceb83a11c3aa62ad5842ef32c70f6096d756bbee85a1e4ec34b8"
+      }
+     ]
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF/blob/0314792d7f1f7e229411f620751375812bb9faf2/README.md"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "architectureFamily": "gemma4",
+     "modelArchitecture": "gemma4 4.6B GGUF Q4_K_M"
+    }
+   },
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "bom-ref": "base:google/gemma-4-E2B-it#for:gemma-4-E2B-it-Q4_K_M.gguf",
+      "group": "google",
+      "name": "gemma-4-E2B-it",
+      "purl": "pkg:huggingface/google/gemma-4-E2B-it",
+      "externalReferences": [
+       {
+        "type": "website",
+        "url": "https://huggingface.co/google/gemma-4-E2B-it"
+       }
+      ],
+      "properties": [
+       {
+        "name": "sec02:revision_sabit",
+        "value": "hayir"
+       }
+      ]
+     }
+    ]
+   },
+   "properties": [
+    {
+     "name": "sec02:boyut_byte",
+     "value": "3106738272"
+    },
+    {
+     "name": "sec02:format",
+     "value": "GGUF v3"
+    },
+    {
+     "name": "sec02:quantization",
+     "value": "Q4_K_M"
+    },
+    {
+     "name": "sec02:gguf_file_type",
+     "value": "15"
+    },
+    {
+     "name": "sec02:tensor_sayisi",
+     "value": "601"
+    },
+    {
+     "name": "sec02:chat_template_sha256",
+     "value": "241c50d86bdfe5e43307da87f559cd2416aacd67a8de46c15acc0105ef2200b7"
+    },
+    {
+     "name": "sec02:quantized_by",
+     "value": "Unsloth"
+    },
+    {
+     "name": "sec02:gguf_base_model_beyani",
+     "value": "google/gemma-4-E2B-it"
+    },
+    {
+     "name": "sec02:kart_base_model_beyani",
+     "value": "google/gemma-4-E2B-it"
+    },
+    {
+     "name": "sec02:hf_gated",
+     "value": "False"
+    },
+    {
+     "name": "sec02:koken_sorunu",
+     "value": "Lisans adı apache-2.0 ama lisans linki başka bir sayfaya gidiyor: https://ai.google.dev/gemma/docs/gemma_4_license"
+    },
+    {
+     "name": "sec02:koken_sorunu",
+     "value": "Köken modelinin revision'ı (commit) hiçbir yerde sabitlenmemiş"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "gguf:ibm-granite/granite-4.2-3b-GGUF@c40945d71cd90f249a56985e8155551a9188dc30/granite-4.2-3b-Q4_K_M.gguf",
+   "group": "ibm-granite",
+   "name": "granite-4.2-3b-Q4_K_M.gguf",
+   "version": "c40945d71cd90f249a56985e8155551a9188dc30",
+   "publisher": "ibm-granite",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "e0406663965846ae22a403456eb826ccce5f450840491f71952f18a7cb78e7d5"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/ibm-granite/granite-4.2-3b-GGUF@c40945d71cd90f249a56985e8155551a9188dc30",
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/ibm-granite/granite-4.2-3b-GGUF/resolve/c40945d71cd90f249a56985e8155551a9188dc30/granite-4.2-3b-Q4_K_M.gguf",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "e0406663965846ae22a403456eb826ccce5f450840491f71952f18a7cb78e7d5"
+      }
+     ]
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/ibm-granite/granite-4.2-3b-GGUF/blob/c40945d71cd90f249a56985e8155551a9188dc30/README.md"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "architectureFamily": "granite",
+     "modelArchitecture": "granite 3B GGUF Q4_K_M"
+    }
+   },
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "bom-ref": "base:ibm-granite/granite-4.2-3b#for:granite-4.2-3b-Q4_K_M.gguf",
+      "group": "ibm-granite",
+      "name": "granite-4.2-3b",
+      "purl": "pkg:huggingface/ibm-granite/granite-4.2-3b",
+      "externalReferences": [
+       {
+        "type": "website",
+        "url": "https://huggingface.co/ibm-granite/granite-4.2-3b"
+       }
+      ],
+      "properties": [
+       {
+        "name": "sec02:revision_sabit",
+        "value": "hayir"
+       }
+      ]
+     }
+    ]
+   },
+   "properties": [
+    {
+     "name": "sec02:boyut_byte",
+     "value": "2244011552"
+    },
+    {
+     "name": "sec02:format",
+     "value": "GGUF v3"
+    },
+    {
+     "name": "sec02:quantization",
+     "value": "Q4_K_M"
+    },
+    {
+     "name": "sec02:gguf_file_type",
+     "value": "15"
+    },
+    {
+     "name": "sec02:tensor_sayisi",
+     "value": "363"
+    },
+    {
+     "name": "sec02:chat_template_sha256",
+     "value": "f0ba43f79b3cabca5e5a7584c77aec92f49feae45cdf7779c87d9fc54cd90258"
+    },
+    {
+     "name": "sec02:quantized_by",
+     "value": "belirtilmemis"
+    },
+    {
+     "name": "sec02:gguf_base_model_beyani",
+     "value": "yok"
+    },
+    {
+     "name": "sec02:kart_base_model_beyani",
+     "value": "ibm-granite/granite-4.2-3b"
+    },
+    {
+     "name": "sec02:hf_gated",
+     "value": "False"
+    },
+    {
+     "name": "sec02:koken_sorunu",
+     "value": "GGUF metadata'sında base model (köken) bilgisi yok"
+    },
+    {
+     "name": "sec02:koken_sorunu",
+     "value": "quantized_by (kimin dönüştürdüğü) bilgisi yok"
+    },
+    {
+     "name": "sec02:koken_sorunu",
+     "value": "Köken modelinin revision'ı (commit) hiçbir yerde sabitlenmemiş"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "gguf:mistralai/Ministral-3-3B-Instruct-2512-GGUF@eb599d408350ea2bb60452cb86be7c7b2fc28227/Ministral-3-3B-Instruct-2512-Q4_K_M.gguf",
+   "group": "mistralai",
+   "name": "Ministral-3-3B-Instruct-2512-Q4_K_M.gguf",
+   "version": "eb599d408350ea2bb60452cb86be7c7b2fc28227",
+   "publisher": "mistralai",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "9ed150d4367e68df0ac8e1540f6ddc65b42d0ee26378329d1ecbca60f93fc5f8"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/mistralai/Ministral-3-3B-Instruct-2512-GGUF@eb599d408350ea2bb60452cb86be7c7b2fc28227",
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512-GGUF/resolve/eb599d408350ea2bb60452cb86be7c7b2fc28227/Ministral-3-3B-Instruct-2512-Q4_K_M.gguf",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "9ed150d4367e68df0ac8e1540f6ddc65b42d0ee26378329d1ecbca60f93fc5f8"
+      }
+     ]
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512-GGUF/blob/eb599d408350ea2bb60452cb86be7c7b2fc28227/README.md"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "architectureFamily": "mistral3",
+     "modelArchitecture": "mistral3 3B GGUF Q4_K_M"
+    }
+   },
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "bom-ref": "base:mistralai/Ministral-3-3B-Instruct-2512#for:Ministral-3-3B-Instruct-2512-Q4_K_M.gguf",
+      "group": "mistralai",
+      "name": "Ministral-3-3B-Instruct-2512",
+      "purl": "pkg:huggingface/mistralai/Ministral-3-3B-Instruct-2512",
+      "externalReferences": [
+       {
+        "type": "website",
+        "url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512"
+       }
+      ],
+      "properties": [
+       {
+        "name": "sec02:revision_sabit",
+        "value": "hayir"
+       }
+      ]
+     }
+    ]
+   },
+   "properties": [
+    {
+     "name": "sec02:boyut_byte",
+     "value": "2147023008"
+    },
+    {
+     "name": "sec02:format",
+     "value": "GGUF v3"
+    },
+    {
+     "name": "sec02:quantization",
+     "value": "Q4_K_M"
+    },
+    {
+     "name": "sec02:gguf_file_type",
+     "value": "15"
+    },
+    {
+     "name": "sec02:tensor_sayisi",
+     "value": "236"
+    },
+    {
+     "name": "sec02:chat_template_sha256",
+     "value": "d28d7df94f0fd7e8d0075a22c473333d6e7dd2bc4c36c83e8b975300a0fb94bc"
+    },
+    {
+     "name": "sec02:quantized_by",
+     "value": "belirtilmemis"
+    },
+    {
+     "name": "sec02:gguf_base_model_beyani",
+     "value": "mistralai/Ministral-3-3B-Base-2512"
+    },
+    {
+     "name": "sec02:kart_base_model_beyani",
+     "value": "mistralai/Ministral-3-3B-Instruct-2512"
+    },
+    {
+     "name": "sec02:hf_gated",
+     "value": "False"
+    },
+    {
+     "name": "sec02:koken_sorunu",
+     "value": "Köken çelişkisi: GGUF 'mistralai/Ministral-3-3B-Base-2512' diyor, model kartı 'mistralai/Ministral-3-3B-Instruct-2512' diyor"
+    },
+    {
+     "name": "sec02:koken_sorunu",
+     "value": "quantized_by (kimin dönüştürdüğü) bilgisi yok"
+    },
+    {
+     "name": "sec02:koken_sorunu",
+     "value": "Köken modelinin revision'ı (commit) hiçbir yerde sabitlenmemiş"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "gguf:unsloth/Qwen3.5-9B-GGUF@3885219b6810b007914f3a7950a8d1b469d598a5/Qwen3.5-9B-Q4_K_M.gguf",
+   "group": "unsloth",
+   "name": "Qwen3.5-9B-Q4_K_M.gguf",
+   "version": "3885219b6810b007914f3a7950a8d1b469d598a5",
+   "publisher": "Unsloth",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-9B/blob/main/LICENSE"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/unsloth/Qwen3.5-9B-GGUF@3885219b6810b007914f3a7950a8d1b469d598a5",
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/Qwen3.5-9B-Q4_K_M.gguf",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
+      }
+     ]
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/blob/3885219b6810b007914f3a7950a8d1b469d598a5/README.md"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "architectureFamily": "qwen35",
+     "modelArchitecture": "qwen35 9B GGUF Q4_K_M"
+    }
+   },
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "bom-ref": "base:Qwen/Qwen3.5-9B#for:Qwen3.5-9B-Q4_K_M.gguf",
+      "group": "Qwen",
+      "name": "Qwen3.5-9B",
+      "purl": "pkg:huggingface/Qwen/Qwen3.5-9B",
+      "externalReferences": [
+       {
+        "type": "website",
+        "url": "https://huggingface.co/Qwen/Qwen3.5-9B"
+       }
+      ],
+      "properties": [
+       {
+        "name": "sec02:revision_sabit",
+        "value": "hayir"
+       }
+      ]
+     }
+    ]
+   },
+   "properties": [
+    {
+     "name": "sec02:boyut_byte",
+     "value": "5680522464"
+    },
+    {
+     "name": "sec02:format",
+     "value": "GGUF v3"
+    },
+    {
+     "name": "sec02:quantization",
+     "value": "Q4_K_M"
+    },
+    {
+     "name": "sec02:gguf_file_type",
+     "value": "15"
+    },
+    {
+     "name": "sec02:tensor_sayisi",
+     "value": "427"
+    },
+    {
+     "name": "sec02:chat_template_sha256",
+     "value": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67"
+    },
+    {
+     "name": "sec02:quantized_by",
+     "value": "Unsloth"
+    },
+    {
+     "name": "sec02:gguf_base_model_beyani",
+     "value": "Qwen/Qwen3.5-9B"
+    },
+    {
+     "name": "sec02:kart_base_model_beyani",
+     "value": "Qwen/Qwen3.5-9B"
+    },
+    {
+     "name": "sec02:hf_gated",
+     "value": "False"
+    },
+    {
+     "name": "sec02:koken_sorunu",
+     "value": "Köken modelinin revision'ı (commit) hiçbir yerde sabitlenmemiş"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "gguf:unsloth/gemma-4-E4B-it-GGUF@bfc15c382204943c3a8fff0c750b94ae2364d7a3/gemma-4-E4B-it-Q4_K_M.gguf",
+   "group": "unsloth",
+   "name": "gemma-4-E4B-it-Q4_K_M.gguf",
+   "version": "bfc15c382204943c3a8fff0c750b94ae2364d7a3",
+   "publisher": "Unsloth",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "85a896a047553e842f25297ee5b031d64ff30147d9c4af17b1e4b394cd1fab87"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0",
+      "url": "https://ai.google.dev/gemma/docs/gemma_4_license"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/unsloth/gemma-4-E4B-it-GGUF@bfc15c382204943c3a8fff0c750b94ae2364d7a3",
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF/resolve/bfc15c382204943c3a8fff0c750b94ae2364d7a3/gemma-4-E4B-it-Q4_K_M.gguf",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "85a896a047553e842f25297ee5b031d64ff30147d9c4af17b1e4b394cd1fab87"
+      }
+     ]
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF/blob/bfc15c382204943c3a8fff0c750b94ae2364d7a3/README.md"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "architectureFamily": "gemma4",
+     "modelArchitecture": "gemma4 7.5B GGUF Q4_K_M"
+    }
+   },
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "bom-ref": "base:google/gemma-4-E4B-it#for:gemma-4-E4B-it-Q4_K_M.gguf",
+      "group": "google",
+      "name": "gemma-4-E4B-it",
+      "purl": "pkg:huggingface/google/gemma-4-E4B-it",
+      "externalReferences": [
+       {
+        "type": "website",
+        "url": "https://huggingface.co/google/gemma-4-E4B-it"
+       }
+      ],
+      "properties": [
+       {
+        "name": "sec02:revision_sabit",
+        "value": "hayir"
+       }
+      ]
+     }
+    ]
+   },
+   "properties": [
+    {
+     "name": "sec02:boyut_byte",
+     "value": "4977171584"
+    },
+    {
+     "name": "sec02:format",
+     "value": "GGUF v3"
+    },
+    {
+     "name": "sec02:quantization",
+     "value": "Q4_K_M"
+    },
+    {
+     "name": "sec02:gguf_file_type",
+     "value": "15"
+    },
+    {
+     "name": "sec02:tensor_sayisi",
+     "value": "720"
+    },
+    {
+     "name": "sec02:chat_template_sha256",
+     "value": "241c50d86bdfe5e43307da87f559cd2416aacd67a8de46c15acc0105ef2200b7"
+    },
+    {
+     "name": "sec02:quantized_by",
+     "value": "Unsloth"
+    },
+    {
+     "name": "sec02:gguf_base_model_beyani",
+     "value": "google/gemma-4-E4B-it"
+    },
+    {
+     "name": "sec02:kart_base_model_beyani",
+     "value": "google/gemma-4-E4B-it"
+    },
+    {
+     "name": "sec02:hf_gated",
+     "value": "False"
+    },
+    {
+     "name": "sec02:koken_sorunu",
+     "value": "Lisans adı apache-2.0 ama lisans linki başka bir sayfaya gidiyor: https://ai.google.dev/gemma/docs/gemma_4_license"
+    },
+    {
+     "name": "sec02:koken_sorunu",
+     "value": "Köken modelinin revision'ı (commit) hiçbir yerde sabitlenmemiş"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "gguf:unsloth/Qwen3.5-4B-GGUF@e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q3_K_M.gguf",
+   "group": "unsloth",
+   "name": "Qwen3.5-4B-Q3_K_M.gguf",
+   "version": "e87f176479d0855a907a41277aca2f8ee7a09523",
+   "publisher": "Unsloth",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "d6981ab4d77ba712b48ef69d69042d75b5e39b9dce5fb5a5b054fd08e06afb95"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-4B/blob/main/LICENSE"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/unsloth/Qwen3.5-4B-GGUF@e87f176479d0855a907a41277aca2f8ee7a09523",
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q3_K_M.gguf",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "d6981ab4d77ba712b48ef69d69042d75b5e39b9dce5fb5a5b054fd08e06afb95"
+      }
+     ]
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/blob/e87f176479d0855a907a41277aca2f8ee7a09523/README.md"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "architectureFamily": "qwen35",
+     "modelArchitecture": "qwen35 4B GGUF Q3_K_M"
+    }
+   },
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "bom-ref": "base:Qwen/Qwen3.5-4B#for:Qwen3.5-4B-Q3_K_M.gguf",
+      "group": "Qwen",
+      "name": "Qwen3.5-4B",
+      "purl": "pkg:huggingface/Qwen/Qwen3.5-4B",
+      "externalReferences": [
+       {
+        "type": "website",
+        "url": "https://huggingface.co/Qwen/Qwen3.5-4B"
+       }
+      ],
+      "properties": [
+       {
+        "name": "sec02:revision_sabit",
+        "value": "hayir"
+       }
+      ]
+     }
+    ]
+   },
+   "properties": [
+    {
+     "name": "sec02:boyut_byte",
+     "value": "2293388448"
+    },
+    {
+     "name": "sec02:format",
+     "value": "GGUF v3"
+    },
+    {
+     "name": "sec02:quantization",
+     "value": "Q3_K_M"
+    },
+    {
+     "name": "sec02:gguf_file_type",
+     "value": "12"
+    },
+    {
+     "name": "sec02:tensor_sayisi",
+     "value": "426"
+    },
+    {
+     "name": "sec02:chat_template_sha256",
+     "value": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67"
+    },
+    {
+     "name": "sec02:quantized_by",
+     "value": "Unsloth"
+    },
+    {
+     "name": "sec02:gguf_base_model_beyani",
+     "value": "Qwen/Qwen3.5-4B"
+    },
+    {
+     "name": "sec02:kart_base_model_beyani",
+     "value": "Qwen/Qwen3.5-4B"
+    },
+    {
+     "name": "sec02:hf_gated",
+     "value": "False"
+    },
+    {
+     "name": "sec02:koken_sorunu",
+     "value": "Köken modelinin revision'ı (commit) hiçbir yerde sabitlenmemiş"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "gguf:unsloth/Qwen3.5-4B-GGUF@e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q4_0.gguf",
+   "group": "unsloth",
+   "name": "Qwen3.5-4B-Q4_0.gguf",
+   "version": "e87f176479d0855a907a41277aca2f8ee7a09523",
+   "publisher": "Unsloth",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "298fcb5fe7a77ccc79745ae24751560c5ac56874caff4bb39b1f2055bd72b8bb"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-4B/blob/main/LICENSE"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/unsloth/Qwen3.5-4B-GGUF@e87f176479d0855a907a41277aca2f8ee7a09523",
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q4_0.gguf",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "298fcb5fe7a77ccc79745ae24751560c5ac56874caff4bb39b1f2055bd72b8bb"
+      }
+     ]
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/blob/e87f176479d0855a907a41277aca2f8ee7a09523/README.md"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "architectureFamily": "qwen35",
+     "modelArchitecture": "qwen35 4B GGUF Q4_0"
+    }
+   },
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "bom-ref": "base:Qwen/Qwen3.5-4B#for:Qwen3.5-4B-Q4_0.gguf",
+      "group": "Qwen",
+      "name": "Qwen3.5-4B",
+      "purl": "pkg:huggingface/Qwen/Qwen3.5-4B",
+      "externalReferences": [
+       {
+        "type": "website",
+        "url": "https://huggingface.co/Qwen/Qwen3.5-4B"
+       }
+      ],
+      "properties": [
+       {
+        "name": "sec02:revision_sabit",
+        "value": "hayir"
+       }
+      ]
+     }
+    ]
+   },
+   "properties": [
+    {
+     "name": "sec02:boyut_byte",
+     "value": "2583221408"
+    },
+    {
+     "name": "sec02:format",
+     "value": "GGUF v3"
+    },
+    {
+     "name": "sec02:quantization",
+     "value": "Q4_0"
+    },
+    {
+     "name": "sec02:gguf_file_type",
+     "value": "2"
+    },
+    {
+     "name": "sec02:tensor_sayisi",
+     "value": "426"
+    },
+    {
+     "name": "sec02:chat_template_sha256",
+     "value": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67"
+    },
+    {
+     "name": "sec02:quantized_by",
+     "value": "Unsloth"
+    },
+    {
+     "name": "sec02:gguf_base_model_beyani",
+     "value": "Qwen/Qwen3.5-4B"
+    },
+    {
+     "name": "sec02:kart_base_model_beyani",
+     "value": "Qwen/Qwen3.5-4B"
+    },
+    {
+     "name": "sec02:hf_gated",
+     "value": "False"
+    },
+    {
+     "name": "sec02:koken_sorunu",
+     "value": "Köken modelinin revision'ı (commit) hiçbir yerde sabitlenmemiş"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "gguf:unsloth/Qwen3.5-4B-GGUF@e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q6_K.gguf",
+   "group": "unsloth",
+   "name": "Qwen3.5-4B-Q6_K.gguf",
+   "version": "e87f176479d0855a907a41277aca2f8ee7a09523",
+   "publisher": "Unsloth",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "fdedd781c9ce676ab66b018ca247ff78e8a33c98098a822c1e2d5075e7718f66"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-4B/blob/main/LICENSE"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/unsloth/Qwen3.5-4B-GGUF@e87f176479d0855a907a41277aca2f8ee7a09523",
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q6_K.gguf",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "fdedd781c9ce676ab66b018ca247ff78e8a33c98098a822c1e2d5075e7718f66"
+      }
+     ]
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/blob/e87f176479d0855a907a41277aca2f8ee7a09523/README.md"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "architectureFamily": "qwen35",
+     "modelArchitecture": "qwen35 4B GGUF Q6_K"
+    }
+   },
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "bom-ref": "base:Qwen/Qwen3.5-4B#for:Qwen3.5-4B-Q6_K.gguf",
+      "group": "Qwen",
+      "name": "Qwen3.5-4B",
+      "purl": "pkg:huggingface/Qwen/Qwen3.5-4B",
+      "externalReferences": [
+       {
+        "type": "website",
+        "url": "https://huggingface.co/Qwen/Qwen3.5-4B"
+       }
+      ],
+      "properties": [
+       {
+        "name": "sec02:revision_sabit",
+        "value": "hayir"
+       }
+      ]
+     }
+    ]
+   },
+   "properties": [
+    {
+     "name": "sec02:boyut_byte",
+     "value": "3525956768"
+    },
+    {
+     "name": "sec02:format",
+     "value": "GGUF v3"
+    },
+    {
+     "name": "sec02:quantization",
+     "value": "Q6_K"
+    },
+    {
+     "name": "sec02:gguf_file_type",
+     "value": "18"
+    },
+    {
+     "name": "sec02:tensor_sayisi",
+     "value": "426"
+    },
+    {
+     "name": "sec02:chat_template_sha256",
+     "value": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67"
+    },
+    {
+     "name": "sec02:quantized_by",
+     "value": "Unsloth"
+    },
+    {
+     "name": "sec02:gguf_base_model_beyani",
+     "value": "Qwen/Qwen3.5-4B"
+    },
+    {
+     "name": "sec02:kart_base_model_beyani",
+     "value": "Qwen/Qwen3.5-4B"
+    },
+    {
+     "name": "sec02:hf_gated",
+     "value": "False"
+    },
+    {
+     "name": "sec02:koken_sorunu",
+     "value": "Köken modelinin revision'ı (commit) hiçbir yerde sabitlenmemiş"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "gguf:unsloth/Qwen3.5-4B-GGUF@e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q8_0.gguf",
+   "group": "unsloth",
+   "name": "Qwen3.5-4B-Q8_0.gguf",
+   "version": "e87f176479d0855a907a41277aca2f8ee7a09523",
+   "publisher": "Unsloth",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "10cc391b403021dd11c614679d2fd92f611c3681d29e29651b717316965d61e1"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-4B/blob/main/LICENSE"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/unsloth/Qwen3.5-4B-GGUF@e87f176479d0855a907a41277aca2f8ee7a09523",
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q8_0.gguf",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "10cc391b403021dd11c614679d2fd92f611c3681d29e29651b717316965d61e1"
+      }
+     ]
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/blob/e87f176479d0855a907a41277aca2f8ee7a09523/README.md"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "architectureFamily": "qwen35",
+     "modelArchitecture": "qwen35 4B GGUF Q8_0"
+    }
+   },
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "bom-ref": "base:Qwen/Qwen3.5-4B#for:Qwen3.5-4B-Q8_0.gguf",
+      "group": "Qwen",
+      "name": "Qwen3.5-4B",
+      "purl": "pkg:huggingface/Qwen/Qwen3.5-4B",
+      "externalReferences": [
+       {
+        "type": "website",
+        "url": "https://huggingface.co/Qwen/Qwen3.5-4B"
+       }
+      ],
+      "properties": [
+       {
+        "name": "sec02:revision_sabit",
+        "value": "hayir"
+       }
+      ]
+     }
+    ]
+   },
+   "properties": [
+    {
+     "name": "sec02:boyut_byte",
+     "value": "4482403488"
+    },
+    {
+     "name": "sec02:format",
+     "value": "GGUF v3"
+    },
+    {
+     "name": "sec02:quantization",
+     "value": "Q8_0"
+    },
+    {
+     "name": "sec02:gguf_file_type",
+     "value": "7"
+    },
+    {
+     "name": "sec02:tensor_sayisi",
+     "value": "426"
+    },
+    {
+     "name": "sec02:chat_template_sha256",
+     "value": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67"
+    },
+    {
+     "name": "sec02:quantized_by",
+     "value": "Unsloth"
+    },
+    {
+     "name": "sec02:gguf_base_model_beyani",
+     "value": "Qwen/Qwen3.5-4B"
+    },
+    {
+     "name": "sec02:kart_base_model_beyani",
+     "value": "Qwen/Qwen3.5-4B"
+    },
+    {
+     "name": "sec02:hf_gated",
+     "value": "False"
+    },
+    {
+     "name": "sec02:koken_sorunu",
+     "value": "Köken modelinin revision'ı (commit) hiçbir yerde sabitlenmemiş"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "cpu-model-set",
+   "dependsOn": [
+    "gguf:unsloth/Qwen3.5-0.8B-GGUF@6ab461498e2023f6e3c1baea90a8f0fe38ab64d0/Qwen3.5-0.8B-Q4_K_M.gguf",
+    "gguf:unsloth/Qwen3.5-2B-GGUF@f6d5376be1edb4d416d56da11e5397a961aca8ae/Qwen3.5-2B-Q4_K_M.gguf",
+    "gguf:unsloth/Qwen3.5-4B-GGUF@e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q4_K_M.gguf",
+    "gguf:unsloth/gemma-4-E2B-it-GGUF@0314792d7f1f7e229411f620751375812bb9faf2/gemma-4-E2B-it-Q4_K_M.gguf",
+    "gguf:ibm-granite/granite-4.2-3b-GGUF@c40945d71cd90f249a56985e8155551a9188dc30/granite-4.2-3b-Q4_K_M.gguf",
+    "gguf:mistralai/Ministral-3-3B-Instruct-2512-GGUF@eb599d408350ea2bb60452cb86be7c7b2fc28227/Ministral-3-3B-Instruct-2512-Q4_K_M.gguf",
+    "gguf:unsloth/Qwen3.5-9B-GGUF@3885219b6810b007914f3a7950a8d1b469d598a5/Qwen3.5-9B-Q4_K_M.gguf",
+    "gguf:unsloth/gemma-4-E4B-it-GGUF@bfc15c382204943c3a8fff0c750b94ae2364d7a3/gemma-4-E4B-it-Q4_K_M.gguf",
+    "gguf:unsloth/Qwen3.5-4B-GGUF@e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q3_K_M.gguf",
+    "gguf:unsloth/Qwen3.5-4B-GGUF@e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q4_0.gguf",
+    "gguf:unsloth/Qwen3.5-4B-GGUF@e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q6_K.gguf",
+    "gguf:unsloth/Qwen3.5-4B-GGUF@e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q8_0.gguf"
+   ]
+  }
+ ]
+}

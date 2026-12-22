@@ -1,0 +1,1568 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:3a80a8b5-688d-4129-910f-55573c9159b6",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-21T14:10:00Z",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "name": "sec02-bilgem-build_bom.py",
+     "version": "1"
+    }
+   ]
+  },
+  "component": {
+   "type": "application",
+   "bom-ref": "sec02:bilgem-model-seti",
+   "name": "TÜBİTAK BİLGEM HF modelleri (3)",
+   "version": "2026-12-21"
+  }
+ },
+ "components": [
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "model:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229",
+   "group": "BILGEM-AI",
+   "name": "Bilge-embedding-1B",
+   "version": "fe80faa4a8fbf0844916e9e6933da7984f9ec229",
+   "publisher": "TÜBİTAK BİLGEM",
+   "licenses": [
+    {
+     "license": {
+      "name": "TÜBİTAK Bilge Community License 1.0 (bilge-community-1.0)",
+      "url": "https://bilge.gov.tr/license"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229",
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/BILGEM-AI/Bilge-embedding-1B/tree/fe80faa4a8fbf0844916e9e6933da7984f9ec229"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/BILGEM-AI/Bilge-embedding-1B/blob/fe80faa4a8fbf0844916e9e6933da7984f9ec229/README.md"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "sentence-similarity",
+     "architectureFamily": "llama"
+    }
+   },
+   "properties": [
+    {
+     "name": "sec02:revision",
+     "value": "fe80faa4a8fbf0844916e9e6933da7984f9ec229"
+    },
+    {
+     "name": "sec02:gated",
+     "value": "auto"
+    },
+    {
+     "name": "sec02:hf_tarama_yapildi",
+     "value": "False"
+    },
+    {
+     "name": "sec02:hf_tarama_sorunlu_dosya",
+     "value": "0"
+    },
+    {
+     "name": "sec02:commit_sayisi",
+     "value": "5"
+    },
+    {
+     "name": "sec02:gecmis_squash",
+     "value": "True"
+    },
+    {
+     "name": "sec02:son_degisiklik",
+     "value": "2026-12-14T11:29:15.000Z"
+    },
+    {
+     "name": "sec02:ozel_kod_dosyalari",
+     "value": "modeling_llama_bidirect.py"
+    },
+    {
+     "name": "sec02:auto_map",
+     "value": "{\"AutoModel\": \"modeling_llama_bidirect.LlamaModel\", \"AutoModelForCausalLM\": \"modeling_llama_bidirect.LlamaForCausalLM\", \"AutoModelForMaskedLM\": \"modeling_llama_bidirect.LlamaForMaskedLM\", \"AutoModelForSequenceClassification\": \"modeling_llama_bidirect.LlamaForSequenceClassification\"}"
+    },
+    {
+     "name": "sec02:trust_remote_code_gerekli",
+     "value": "evet"
+    },
+    {
+     "name": "sec02:agirlik_formati",
+     "value": "safetensors (pickle yok)"
+    },
+    {
+     "name": "sec02:chat_template_sha256",
+     "value": "yok"
+    },
+    {
+     "name": "sec02:mimari",
+     "value": "LlamaModel"
+    },
+    {
+     "name": "sec02:base_model_beyani",
+     "value": "kartta yazili: BİLGE-1B-Base (HF'de yayinlanmamis, makine okunur base_model yok)"
+    }
+   ],
+   "components": [
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/.gitattributes",
+     "name": ".gitattributes",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "1570"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/1_Pooling/config.json",
+     "name": "1_Pooling/config.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "f8ece1f30de53c0e07088667630a7ae5072eba3a38a772b94d31b04c2afbe91f"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "297"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/2_Normalize/config.json",
+     "name": "2_Normalize/config.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "a07803ce924cf052081728921639fe83c0bc9a99c2d4c771836d883ee91d7233"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "34"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/LICENSE",
+     "name": "LICENSE",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "0911928bed66a7f6e1961ae61c55db611468006add1e6855fccc7b5677fd2531"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "21631"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/NOTICE",
+     "name": "NOTICE",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "60c1b78df42af6fc12de599104f38fa3001a71a73697d2797039b983bfa8dcb2"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "395"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/README.md",
+     "name": "README.md",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "135ef9dd0e67d3af8763ec920d21731656a84f6f2800e2ef6c50ed303d1135cc"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "20312"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/TRADEMARK.md",
+     "name": "TRADEMARK.md",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "6e37d1786cd14142b469ed01714ca2794d91755752eef0a4e30dbde75f738fba"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "5644"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/config.json",
+     "name": "config.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "eac9d81ce33de8f19c68ef8b87f51f14399365ef82ab35e54832a5414b190a88"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "1158"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/config_sentence_transformers.json",
+     "name": "config_sentence_transformers.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "94d13ac9394dbf050c14b1b7497af4d978194020f440bae0fd4e8cb16cf5703c"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "557"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/model.safetensors",
+     "name": "model.safetensors",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "897be5643445420ac10cf152b6c812a54519e738225b186cfc45bba8881df27f"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "2536132168"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/modeling_llama_bidirect.py",
+     "name": "modeling_llama_bidirect.py",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "b60c0798118039bbcef5f54058703870d400c72eb99ba7244e0dbce6f46680d3"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "24117"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/modules.json",
+     "name": "modules.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "349"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/sentence_bert_config.json",
+     "name": "sentence_bert_config.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "23aa234ef6021d513cdf56947c07aaa6977000d85dcd1fd423f650b3382a39ca"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "55"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/special_tokens_map.json",
+     "name": "special_tokens_map.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "22e8f358b8b45aaa5c17069508248f5c3a2196ad208a9112c29cefb4111c636e"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "583"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/tokenizer.json",
+     "name": "tokenizer.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "14c464852f93d493f7a0814a28c62f3fecedfcc987ee2e6a3714266fb72cff88"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "10857680"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/tokenizer_config.json",
+     "name": "tokenizer_config.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "0a89d3694375e95e7b00821f66da927df3f91db35403fcad95942b02b4fd2eba"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "51352"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "model:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88",
+   "group": "BILGEM-AI",
+   "name": "Bilge-9B-base",
+   "version": "80a1afcddd45b33cebad7924d3233316d33dde88",
+   "publisher": "TÜBİTAK BİLGEM",
+   "licenses": [
+    {
+     "license": {
+      "name": "TÜBİTAK Bilge Community License 1.0 (bilge-community-1.0)",
+      "url": "https://bilge.gov.tr/license"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88",
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base/tree/80a1afcddd45b33cebad7924d3233316d33dde88"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base/blob/80a1afcddd45b33cebad7924d3233316d33dde88/README.md"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "architectureFamily": "qwen3"
+    }
+   },
+   "properties": [
+    {
+     "name": "sec02:revision",
+     "value": "80a1afcddd45b33cebad7924d3233316d33dde88"
+    },
+    {
+     "name": "sec02:gated",
+     "value": "auto"
+    },
+    {
+     "name": "sec02:hf_tarama_yapildi",
+     "value": "True"
+    },
+    {
+     "name": "sec02:hf_tarama_sorunlu_dosya",
+     "value": "0"
+    },
+    {
+     "name": "sec02:commit_sayisi",
+     "value": "2"
+    },
+    {
+     "name": "sec02:gecmis_squash",
+     "value": "True"
+    },
+    {
+     "name": "sec02:son_degisiklik",
+     "value": "2026-12-11T07:30:51.000Z"
+    },
+    {
+     "name": "sec02:ozel_kod_dosyalari",
+     "value": "yok"
+    },
+    {
+     "name": "sec02:auto_map",
+     "value": "yok"
+    },
+    {
+     "name": "sec02:trust_remote_code_gerekli",
+     "value": "hayir"
+    },
+    {
+     "name": "sec02:agirlik_formati",
+     "value": "safetensors (pickle yok)"
+    },
+    {
+     "name": "sec02:chat_template_sha256",
+     "value": "yok"
+    },
+    {
+     "name": "sec02:mimari",
+     "value": "Qwen3ForCausalLM"
+    },
+    {
+     "name": "sec02:tensor_sayisi",
+     "value": "399"
+    },
+    {
+     "name": "sec02:baslik_kontrolu",
+     "value": "bosluk/cakisma/ek veri yok"
+    },
+    {
+     "name": "sec02:base_model_beyani",
+     "value": "kartta yazili: sifirdan egitim"
+    }
+   ],
+   "components": [
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88/.gitattributes",
+     "name": ".gitattributes",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "1563eb0c78e26e82e448166a3810c64ca12e92358df812b5979abee94782b9bd"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "1618"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88/LICENSE",
+     "name": "LICENSE",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "0911928bed66a7f6e1961ae61c55db611468006add1e6855fccc7b5677fd2531"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "21631"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88/NOTICE",
+     "name": "NOTICE",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "e6c8b1a72e3bd39691b6fd56568be6b76bd621fbbde0342fb4c5733f779c4b21"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "390"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88/README.md",
+     "name": "README.md",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "c95fde7eeae9dd4875006b35f105e8607f462820d018e3ab30611c9aa100abc1"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "6598"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88/TRADEMARK.md",
+     "name": "TRADEMARK.md",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "6e37d1786cd14142b469ed01714ca2794d91755752eef0a4e30dbde75f738fba"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "5644"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88/config.json",
+     "name": "config.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "964348d442b80cecf7e624d9480f27347c8dce46d030cb6f905f3d2bea4cc5e2"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "1581"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88/generation_config.json",
+     "name": "generation_config.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "04a08f90a5907719373f9a7f20a782c9ee85a306977e6bd81c2f99ac4afdc806"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "250"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88/model.safetensors",
+     "name": "model.safetensors",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "4143d31e17dd054485e0aa7d2dec4330168f7fce80be8994991269617fa7ea12"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "18063433152"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "hayir (HF LFS sha256, indirilmedi)"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88/tokenizer.json",
+     "name": "tokenizer.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "a4dec2a3a50d29eadfda1e2a9ccf2d346dc91064045b0658662e97b4cd106ef1"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "10857340"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88/tokenizer_config.json",
+     "name": "tokenizer_config.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "f2fbca6c544f49d777acf82ce80a779f465e12c23f6c3bacb350229172d4e57c"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "334"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "model:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103",
+   "group": "BILGEM-AI",
+   "name": "Bilge-gemma3-27b-translate",
+   "version": "e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103",
+   "publisher": "TÜBİTAK BİLGEM",
+   "licenses": [
+    {
+     "license": {
+      "name": "Gemma Terms of Use + TÜBİTAK Bilge Additional Terms (Gemma-Based Models)",
+      "url": "https://ai.google.dev/gemma/terms"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103",
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/BILGEM-AI/Bilge-gemma3-27b-translate/tree/e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/BILGEM-AI/Bilge-gemma3-27b-translate/blob/e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/README.md"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "image-text-to-text",
+     "architectureFamily": "gemma3"
+    }
+   },
+   "properties": [
+    {
+     "name": "sec02:revision",
+     "value": "e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103"
+    },
+    {
+     "name": "sec02:gated",
+     "value": "auto"
+    },
+    {
+     "name": "sec02:hf_tarama_yapildi",
+     "value": "False"
+    },
+    {
+     "name": "sec02:hf_tarama_sorunlu_dosya",
+     "value": "0"
+    },
+    {
+     "name": "sec02:commit_sayisi",
+     "value": "2"
+    },
+    {
+     "name": "sec02:gecmis_squash",
+     "value": "True"
+    },
+    {
+     "name": "sec02:son_degisiklik",
+     "value": "2026-12-11T07:32:36.000Z"
+    },
+    {
+     "name": "sec02:ozel_kod_dosyalari",
+     "value": "yok"
+    },
+    {
+     "name": "sec02:auto_map",
+     "value": "yok"
+    },
+    {
+     "name": "sec02:trust_remote_code_gerekli",
+     "value": "hayir"
+    },
+    {
+     "name": "sec02:agirlik_formati",
+     "value": "safetensors (pickle yok)"
+    },
+    {
+     "name": "sec02:chat_template_sha256",
+     "value": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4"
+    },
+    {
+     "name": "sec02:mimari",
+     "value": "Gemma3ForConditionalGeneration"
+    },
+    {
+     "name": "sec02:tensor_sayisi",
+     "value": "1247"
+    },
+    {
+     "name": "sec02:baslik_kontrolu",
+     "value": "bosluk/cakisma/ek veri yok"
+    }
+   ],
+   "components": [
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/.gitattributes",
+     "name": ".gitattributes",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "1570"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/BILGE_ADDITIONAL_TERMS.txt",
+     "name": "BILGE_ADDITIONAL_TERMS.txt",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "2f1beffaa17ff8abbda317e6cb68ef48c1e897f40ca09fd5534e7000bc13a1ae"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "18213"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/LICENSE",
+     "name": "LICENSE",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "e77acc0d3163bb7534675045c584b4d04b387b529239fc4b3647da0a01ba4745"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "10541"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/NOTICE",
+     "name": "NOTICE",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "fe4360c8fcc1dc9f637ac8a325823db2305d7e0ff3e6a7cc6d5c986070e598f5"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "730"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/README.md",
+     "name": "README.md",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "aa463707ecb2693181f81cfdf067f290ff9c7db878543b085f182de562f2c58c"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "8177"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/TRADEMARK.md",
+     "name": "TRADEMARK.md",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "6e37d1786cd14142b469ed01714ca2794d91755752eef0a4e30dbde75f738fba"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "5644"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/added_tokens.json",
+     "name": "added_tokens.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "50b2f405ba56a26d4913fd772089992252d7f942123cc0a034d96424221ba946"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "35"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/chat_template.jinja",
+     "name": "chat_template.jinja",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "1532"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/config.json",
+     "name": "config.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "1458f3188e6c29ebbfca4028ee4737fcef24d716da57bd9655031782d085eafc"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "971"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/generation_config.json",
+     "name": "generation_config.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "34530fd5f12ac3d758ae6c7054b32861029812025de6177d2b06ac4e2400f195"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "230"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00001-of-00012.safetensors",
+     "name": "model-00001-of-00012.safetensors",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "93bac08f0fb53fe781eba750dcd05e20adf22bd711a901442fb7050708114717"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "4933291368"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "hayir (HF LFS sha256, indirilmedi)"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00002-of-00012.safetensors",
+     "name": "model-00002-of-00012.safetensors",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "5cd88c65caf50b701944e9fe0f7883404242c97681ae5456273861e3a25f4d09"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "4954792944"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "hayir (HF LFS sha256, indirilmedi)"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00003-of-00012.safetensors",
+     "name": "model-00003-of-00012.safetensors",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "c9f025b575814e6a26ebfb6ccce3b2fae31ef4457b223edb0c6f534b5d62d3ab"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "4954792984"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "hayir (HF LFS sha256, indirilmedi)"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00004-of-00012.safetensors",
+     "name": "model-00004-of-00012.safetensors",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "2478ffaa83c1f79fd6f6f5dbfc3c021da14eba0d257631c77ac238a02d089d56"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "4954793016"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "hayir (HF LFS sha256, indirilmedi)"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00005-of-00012.safetensors",
+     "name": "model-00005-of-00012.safetensors",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "2b2b73be7268852262ee70045fda9055b9a9cbbd8297d5d4a8e25397df6396e4"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "4954793016"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "hayir (HF LFS sha256, indirilmedi)"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00006-of-00012.safetensors",
+     "name": "model-00006-of-00012.safetensors",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "d563ea29d8b85358f285c37c6a9a06fd4dc5ee6284c5ba85c3f19c4656d2e195"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "4954793016"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "hayir (HF LFS sha256, indirilmedi)"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00007-of-00012.safetensors",
+     "name": "model-00007-of-00012.safetensors",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "8ca68a3488176a443d17a31eaaf4664455f0bc34f21a3b0a09488ff2237bfb3e"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "4954793016"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "hayir (HF LFS sha256, indirilmedi)"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00008-of-00012.safetensors",
+     "name": "model-00008-of-00012.safetensors",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "e4f070bcf40c85749b9ec6e5680d80f0846ef79ad8f83e87df914178a725c097"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "4954793016"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "hayir (HF LFS sha256, indirilmedi)"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00009-of-00012.safetensors",
+     "name": "model-00009-of-00012.safetensors",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "76d87febd32a996067685f81ee01102037812e4241dd268e1080f435359c0abd"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "4954793016"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "hayir (HF LFS sha256, indirilmedi)"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00010-of-00012.safetensors",
+     "name": "model-00010-of-00012.safetensors",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "6f962f0b595b559559164f22a5801739d7eab35b5b0baff499f766ec9be63f01"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "4954793016"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "hayir (HF LFS sha256, indirilmedi)"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00011-of-00012.safetensors",
+     "name": "model-00011-of-00012.safetensors",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "0e437474a6e9848c9e983d16def8c0f7121cd471f2c2b5bd889290c9609edabe"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "4997942528"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "hayir (HF LFS sha256, indirilmedi)"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00012-of-00012.safetensors",
+     "name": "model-00012-of-00012.safetensors",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "c489772301ab06efff00e6213fc42bf4705c3df0a530bc416e5db096a9729c97"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "340609032"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "hayir (HF LFS sha256, indirilmedi)"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model.safetensors.index.json",
+     "name": "model.safetensors.index.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "08bdbfb3cd33ac5b21abd9ed145026784142c8a54086d4a00e7dc60567d37f7e"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "126688"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/preprocessor_config.json",
+     "name": "preprocessor_config.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "f688d6bb20c5017601c4011de7ca656da8485b540b05013efdaf986c0fcc918d"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "570"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/processor_config.json",
+     "name": "processor_config.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "3ffd5f11778dc73e2b69b3c00535e4121e1badf7018136263cd17b5b34fbaa53"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "70"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/prohibited_use_policy.md",
+     "name": "prohibited_use_policy.md",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "d1d2e329f57c56e351db7eac6fa668e58ac8acb33c55ced216438278a474d7ff"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "3880"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/special_tokens_map.json",
+     "name": "special_tokens_map.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "45a857d8a2495d0be30a5d2d6de03278195eb028b6e0b8efc248bfa697d65f05"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "670"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/tokenizer.json",
+     "name": "tokenizer.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "33384568"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "bom-ref": "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/tokenizer_config.json",
+     "name": "tokenizer_config.json",
+     "hashes": [
+      {
+       "alg": "SHA-256",
+       "content": "1d3c95a6f61653c95c872a12ef380fea4ea5df549013aab9b75559d560f24037"
+      }
+     ],
+     "properties": [
+      {
+       "name": "sec02:boyut_byte",
+       "value": "1157067"
+      },
+      {
+       "name": "sec02:yerelde_dogrulandi",
+       "value": "evet"
+      }
+     ]
+    }
+   ],
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "bom-ref": "base:google/gemma-3-27b-pt#for:Bilge-gemma3-27b-translate",
+      "name": "google/gemma-3-27b-pt",
+      "purl": "pkg:huggingface/google/gemma-3-27b-pt",
+      "properties": [
+       {
+        "name": "sec02:revision_sabit",
+        "value": "hayir"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "sec02:bilgem-model-seti",
+   "dependsOn": [
+    "model:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229",
+    "model:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88",
+    "model:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103"
+   ]
+  },
+  {
+   "ref": "model:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229",
+   "dependsOn": [
+    "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/.gitattributes",
+    "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/1_Pooling/config.json",
+    "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/2_Normalize/config.json",
+    "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/LICENSE",
+    "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/NOTICE",
+    "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/README.md",
+    "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/TRADEMARK.md",
+    "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/config.json",
+    "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/config_sentence_transformers.json",
+    "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/model.safetensors",
+    "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/modeling_llama_bidirect.py",
+    "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/modules.json",
+    "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/sentence_bert_config.json",
+    "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/special_tokens_map.json",
+    "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/tokenizer.json",
+    "file:BILGEM-AI/Bilge-embedding-1B@fe80faa4a8fbf0844916e9e6933da7984f9ec229/tokenizer_config.json"
+   ]
+  },
+  {
+   "ref": "model:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88",
+   "dependsOn": [
+    "file:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88/.gitattributes",
+    "file:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88/LICENSE",
+    "file:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88/NOTICE",
+    "file:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88/README.md",
+    "file:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88/TRADEMARK.md",
+    "file:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88/config.json",
+    "file:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88/generation_config.json",
+    "file:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88/model.safetensors",
+    "file:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88/tokenizer.json",
+    "file:BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88/tokenizer_config.json"
+   ]
+  },
+  {
+   "ref": "model:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103",
+   "dependsOn": [
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/.gitattributes",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/BILGE_ADDITIONAL_TERMS.txt",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/LICENSE",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/NOTICE",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/README.md",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/TRADEMARK.md",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/added_tokens.json",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/chat_template.jinja",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/config.json",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/generation_config.json",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00001-of-00012.safetensors",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00002-of-00012.safetensors",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00003-of-00012.safetensors",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00004-of-00012.safetensors",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00005-of-00012.safetensors",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00006-of-00012.safetensors",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00007-of-00012.safetensors",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00008-of-00012.safetensors",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00009-of-00012.safetensors",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00010-of-00012.safetensors",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00011-of-00012.safetensors",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model-00012-of-00012.safetensors",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/model.safetensors.index.json",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/preprocessor_config.json",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/processor_config.json",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/prohibited_use_policy.md",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/special_tokens_map.json",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/tokenizer.json",
+    "file:BILGEM-AI/Bilge-gemma3-27b-translate@e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103/tokenizer_config.json"
+   ]
+  }
+ ]
+}

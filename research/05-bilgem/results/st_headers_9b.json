@@ -1,0 +1,24 @@
+{
+ "repo": "BILGEM-AI/Bilge-9B-base",
+ "revision": "80a1afcddd45b33cebad7924d3233316d33dde88",
+ "files": {
+  "model.safetensors": {
+   "size": 18063433152,
+   "lfs_sha256": "4143d31e17dd054485e0aa7d2dec4330168f7fce80be8994991269617fa7ea12",
+   "header_bytes": 46520,
+   "metadata": {
+    "format": "pt"
+   },
+   "tensors": 399,
+   "dtypes": {
+    "BF16": 399
+   },
+   "first_offset_zero": true,
+   "gaps_or_overlaps": [],
+   "shape_dtype_mismatch": [],
+   "data_end": 18063433152,
+   "trailing_bytes": 0
+  }
+ },
+ "total_tensors": 399
+}

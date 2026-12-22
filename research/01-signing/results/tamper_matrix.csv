@@ -1,0 +1,14 @@
+durum,beklenen,sonuc,exit_kodlari,verify_s_ort,son_mesaj
+00_degisiklik_yok,gecer,GECTI,0 0 0,1.133,Verification succeeded
+01_gguf_orta_1byte,kalir,KALDI,1 1 1,1.103,"Verification failed with error: Signature mismatch: [""Hash mismatch for 'Qwen3.5-0.8B-Q4_K_M.gguf': Expected 'Digest(algorithm='sha256', digest_value=b'\\xbd%\\"
+02_gguf_baslik_1byte,kalir,KALDI,1 1 1,1.066,"Verification failed with error: Signature mismatch: [""Hash mismatch for 'Qwen3.5-0.8B-Q4_K_M.gguf': Expected 'Digest(algorithm='sha256', digest_value=b'\\xbd%\\"
+03_gguf_son_byte,kalir,KALDI,1 1 1,1.053,"Verification failed with error: Signature mismatch: ['Hash mismatch for \'Qwen3.5-0.8B-Q4_K_M.gguf\': Expected \'Digest(algorithm=\'sha256\', digest_value=b\'\\"
+04_gguf_sonuna_ekleme,kalir,KALDI,1 1 1,0.922,"Verification failed with error: Signature mismatch: [""Hash mismatch for 'Qwen3.5-0.8B-Q4_K_M.gguf': Expected 'Digest(algorithm='sha256', digest_value=b'\\xbd%\\"
+05_chat_template_degisti,kalir,KALDI,1 1 1,1.070,"Verification failed with error: Signature mismatch: [""Hash mismatch for 'chat_template.jinja': Expected 'Digest(algorithm='sha256', digest_value=b'\\t`\\x8dL\\x"
+06_config_silindi,kalir,KALDI,1 1 1,1.020,"Verification failed with error: Signature mismatch: [""Missing files in model 'model_a': config.json""]"
+07_fazla_dosya_eklendi,kalir,KALDI,1 1 1,1.209,"Verification failed with error: Signature mismatch: [""Extra files found in model 'model_a': ek_kod.py""]"
+08_dosya_yeniden_adlandirildi,kalir,KALDI,1 1 1,1.114,"Verification failed with error: Signature mismatch: [""Extra files found in model 'model_a': config2.json"", ""Missing files in model 'model_a': config.json""]"
+09_yanlis_acik_anahtar,kalir,KALDI,1 1 1,0.861,Verification failed with error: Key mismatch: The public key hash in the signature's verification material does not match the provided public key.
+10_imza_dosyasi_oynandi,kalir,KALDI,1 1 1,0.843,Verification failed with error:
+11_ignore_klasorune_dosya_.git,gecer?,GECTI,0 0 0,1.135,Verification succeeded
+12_sadece_tarih_degisti,gecer,GECTI,0 0 0,1.034,Verification succeeded

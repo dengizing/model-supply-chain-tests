@@ -1,0 +1,33 @@
+{
+ "model_revision": "fe80faa4a8fbf0844916e9e6933da7984f9ec229",
+ "veri": "mteb/XQuADRetrieval tr @194842d6a49b",
+ "belge": 240,
+ "sorgu": 150,
+ "sonuc": {
+  "orijinal": {
+   "ndcg@10": 0.9723,
+   "recall@1": 0.9333,
+   "ort_kosinus_orijinale": 1.0
+  },
+  "pooling_cls": {
+   "ndcg@10": 0.8702,
+   "recall@1": 0.7933,
+   "ort_kosinus_orijinale": 0.3408
+  },
+  "pooling_last": {
+   "ndcg@10": 0.8484,
+   "recall@1": 0.7,
+   "ort_kosinus_orijinale": 0.8106
+  },
+  "yonerge_yok": {
+   "ndcg@10": 0.9657,
+   "recall@1": 0.92,
+   "ort_kosinus_orijinale": 0.8527
+  },
+  "yonerge_degisti": {
+   "ndcg@10": 0.9483,
+   "recall@1": 0.8867,
+   "ort_kosinus_orijinale": 0.746
+  }
+ }
+}

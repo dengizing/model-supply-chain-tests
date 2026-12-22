@@ -1,0 +1,205 @@
+20c20
+< from typing import Callable, Optional, Union
+---
+> from typing import Callable, Optional, Union, List, Tuple
+23a24
+> from torch.nn import CrossEntropyLoss
+25,30c26,30
+< from ...activations import ACT2FN
+< from ...cache_utils import Cache, DynamicCache
+< from ...generation import GenerationMixin
+< from ...integrations import use_kernel_forward_from_hub
+< from ...masking_utils import create_causal_mask
+< from ...modeling_layers import (
+---
+> from transformers.activations import ACT2FN
+> from transformers.cache_utils import Cache, DynamicCache
+> from transformers.generation import GenerationMixin
+> from transformers.integrations import use_kernel_forward_from_hub
+> from transformers.modeling_layers import (
+36c36
+< from ...modeling_outputs import (
+---
+> from transformers.modeling_outputs import (
+38a39
+>     MaskedLMOutput
+40,47c41,51
+< from ...modeling_rope_utils import ROPE_INIT_FUNCTIONS, dynamic_rope_update
+< from ...modeling_utils import ALL_ATTENTION_FUNCTIONS, PreTrainedModel
+< from ...processing_utils import Unpack
+< from ...utils import TransformersKwargs, auto_docstring, can_return_tuple, logging
+< from ...utils.deprecation import deprecate_kwarg
+< from ...utils.generic import check_model_inputs
+< from .configuration_llama import LlamaConfig
+< 
+---
+> from transformers.modeling_rope_utils import ROPE_INIT_FUNCTIONS, dynamic_rope_update
+> from transformers.modeling_utils import ALL_ATTENTION_FUNCTIONS, PreTrainedModel
+> from transformers.processing_utils import Unpack
+> from transformers.utils import TransformersKwargs, auto_docstring, can_return_tuple, logging
+> try:
+>     # transformers >= 5.2 renamed the decorator: 5.2 and 5.3 have no `check_model_inputs` at all,
+>     # and from 5.4 it is only a deprecated alias of `merge_with_config_defaults`.
+>     from transformers.utils.generic import merge_with_config_defaults as check_model_inputs
+> except ImportError:  # transformers 4.57 - 5.1
+>     from transformers.utils.generic import check_model_inputs
+> from transformers.models.llama.configuration_llama import LlamaConfig
+51a56,68
+> def _prepare_4d_attention_mask(mask: torch.Tensor, dtype: torch.dtype, tgt_len: Optional[int] = None):
+>     """Expand a `[bsz, src_len]` padding mask to an additive `[bsz, 1, tgt_len, src_len]` bidirectional mask.
+> 
+>     Same computation as `transformers.modeling_attn_mask_utils._prepare_4d_attention_mask`, kept here because
+>     transformers has deprecated that module for removal.
+>     """
+>     bsz, src_len = mask.size()
+>     tgt_len = tgt_len if tgt_len is not None else src_len
+>     expanded_mask = mask[:, None, None, :].expand(bsz, 1, tgt_len, src_len).to(dtype)
+>     inverted_mask = torch.tensor(1.0, dtype=dtype) - expanded_mask
+>     return inverted_mask.masked_fill(inverted_mask.to(torch.bool), torch.finfo(dtype).min)
+> 
+> 
+74,75d90
+<     inv_freq: torch.Tensor  # fix linting for `register_buffer`
+< 
+208c223
+<         self.is_causal = True
+---
+>         self.is_causal = False
+223d237
+<     @deprecate_kwarg("past_key_value", new_name="past_key_values", version="4.58")
+229c243
+<         past_key_values: Optional[Cache] = None,
+---
+>         past_key_value: Optional[Cache] = None,
+243c257
+<         if past_key_values is not None:
+---
+>         if past_key_value is not None:
+246c260
+<             key_states, value_states = past_key_values.update(key_states, value_states, self.layer_idx, cache_kwargs)
+---
+>             key_states, value_states = past_key_value.update(key_states, value_states, self.layer_idx, cache_kwargs)
+279d292
+<     @deprecate_kwarg("past_key_value", new_name="past_key_values", version="4.58")
+285c298
+<         past_key_values: Optional[Cache] = None,
+---
+>         past_key_value: Optional[Cache] = None,
+290c303
+<     ) -> torch.Tensor:
+---
+>     ) -> tuple[torch.Tensor]:
+298c311
+<             past_key_values=past_key_values,
+---
+>             past_key_value=past_key_value,
+371c384
+<             past_key_values = DynamicCache(config=self.config)
+---
+>             past_key_values = DynamicCache()
+382,389c395,402
+<         causal_mask = create_causal_mask(
+<             config=self.config,
+<             input_embeds=inputs_embeds,
+<             attention_mask=attention_mask,
+<             cache_position=cache_position,
+<             past_key_values=past_key_values,
+<             position_ids=position_ids,
+<         )
+---
+>         if attention_mask is not None:
+>             # This creates a bidirectional mask that only masks out padding tokens
+>             extended_attention_mask = _prepare_4d_attention_mask(
+>                 attention_mask,
+>                 inputs_embeds.dtype
+>                 )
+>         else:
+>             extended_attention_mask = None
+397c410
+<                 attention_mask=causal_mask,
+---
+>                 attention_mask=extended_attention_mask,
+399c412
+<                 past_key_values=past_key_values,
+---
+>                 past_key_value=past_key_values,
+426a440,445
+>     def set_decoder(self, decoder):
+>         self.model = decoder
+> 
+>     def get_decoder(self):
+>         return self.model
+> 
+487a507,572
+> class LlamaForMaskedLM(LlamaPreTrainedModel):
+>     _tied_weights_keys = ["lm_head.weight"]
+> 
+>     def __init__(self, config):
+>         super().__init__(config)
+>         self.model = LlamaModel(config)
+>         self.vocab_size = config.vocab_size
+>         self.lm_head = nn.Linear(config.hidden_size, config.vocab_size, bias=False)
+> 
+>         # Initialize weights and apply final processing
+>         self.post_init()
+> 
+>     def get_output_embeddings(self):
+>         return self.lm_head
+> 
+>     def set_output_embeddings(self, new_embeddings):
+>         self.lm_head = new_embeddings
+> 
+>     def forward(
+>         self,
+>         input_ids: torch.LongTensor = None,
+>         attention_mask: Optional[torch.Tensor] = None,
+>         position_ids: Optional[torch.LongTensor] = None,
+>         past_key_values: Optional[List[torch.FloatTensor]] = None,
+>         inputs_embeds: Optional[torch.FloatTensor] = None,
+>         labels: Optional[torch.LongTensor] = None,
+>         output_attentions: Optional[bool] = None,
+>         output_hidden_states: Optional[bool] = None,
+>         return_dict: Optional[bool] = None,
+>     ) -> Union[Tuple, MaskedLMOutput]:
+> 
+>         return_dict = return_dict if return_dict is not None else self.config.use_return_dict
+> 
+>         # Use your custom bidirectional base model
+>         outputs = self.model(
+>             input_ids,
+>             attention_mask=attention_mask,
+>             position_ids=position_ids,
+>             past_key_values=past_key_values,
+>             inputs_embeds=inputs_embeds,
+>             output_attentions=output_attentions,
+>             output_hidden_states=output_hidden_states,
+>             return_dict=return_dict,
+>         )
+> 
+>         hidden_states = outputs[0]
+>         logits = self.lm_head(hidden_states)
+> 
+>         loss = None
+>         if labels is not None:
+>             # Masked LM loss: no shifting of labels/logits
+>             loss_fct = CrossEntropyLoss()
+>             loss = loss_fct(logits.view(-1, self.config.vocab_size), labels.view(-1))
+> 
+>         if not return_dict:
+>             output = (logits,) + outputs[2:]
+>             return ((loss,) + output) if loss is not None else output
+> 
+>         return MaskedLMOutput(
+>             loss=loss,
+>             logits=logits,
+>             hidden_states=outputs.hidden_states,
+>             attentions=outputs.attentions,
+>         )
+> 
+> 
+505c590,591
+< ]
+---
+>     "LlamaForMaskedLM"
+> ]
+\ No newline at end of file

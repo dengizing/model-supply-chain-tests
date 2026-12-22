@@ -1,0 +1,18 @@
+## 1) indirilen dosyalar
+Bilge-embedding-1B: eslesen 16, diskte yok 0, fazla 0
+Bilge-9B-base: eslesen 9, diskte yok 1, fazla 0
+Bilge-gemma3-27b-translate: eslesen 17, diskte yok 12, fazla 0
+SONUC: TEMIZ
+exit=0
+
+## 2) imza kopyasinda pooling mean->cls + 11 Aralik kodu
+  UYUSMAZ  Bilge-embedding-1B/1_Pooling/config.json
+  UYUSMAZ  Bilge-embedding-1B/modeling_llama_bidirect.py
+Bilge-embedding-1B: eslesen 14, diskte yok 0, fazla 0
+SONUC: 2 SORUN
+exit=1
+
+## 3) geri alindi
+Bilge-embedding-1B: eslesen 16, diskte yok 0, fazla 0
+SONUC: TEMIZ
+exit=0

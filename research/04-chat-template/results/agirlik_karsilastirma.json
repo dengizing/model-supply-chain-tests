@@ -1,0 +1,11 @@
+{
+ "tensor_sayisi": 426,
+ "ayni_tensor": 426,
+ "farkli_tensor": [],
+ "metadata_anahtar_sayisi": 46,
+ "farkli_metadata": [
+  "tokenizer.chat_template"
+ ],
+ "agirlik_ozeti_orijinal": "da72904854cf876cee4ad59031ad4c270132e79bb258242d32228dca21b2d61c",
+ "agirlik_ozeti_degistirilmis": "da72904854cf876cee4ad59031ad4c270132e79bb258242d32228dca21b2d61c"
+}

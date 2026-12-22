@@ -1,0 +1,12 @@
+durum,beklenen,sonuc,exit_kodlari,verify_s_ort,son_mesaj
+00_degisiklik_yok,gecer,GECTI,0 0 0,15.03,Verification succeeded
+01_safetensors_orta_1byte,kalir,KALDI,1 1 1,17.26,"Verification failed with error: Signature mismatch: ['Hash mismatch for \'model.safetensors\': Expected \'Digest(algorithm=\'sha256\', digest_value=b\'\\x89{\\x"
+02_safetensors_baslik_1byte,kalir,KALDI,1 1 1,12.93,"Verification failed with error: Signature mismatch: ['Hash mismatch for \'model.safetensors\': Expected \'Digest(algorithm=\'sha256\', digest_value=b\'\\x89{\\x"
+03_ozel_koda_satir_eklendi,kalir,KALDI,1 1 1,14.17,"Verification failed with error: Signature mismatch: [""Hash mismatch for 'modeling_llama_bidirect.py': Expected 'Digest(algorithm='sha256', digest_value=b'\\xb6\"
+04_ozel_kod_11aralik_surumu,kalir,KALDI,1 1 1,11.06,"Verification failed with error: Signature mismatch: [""Hash mismatch for 'modeling_llama_bidirect.py': Expected 'Digest(algorithm='sha256', digest_value=b'\\xb6\"
+05_config_11aralik_surumu,kalir,KALDI,1 1 1,13.81,"Verification failed with error: Signature mismatch: [""Hash mismatch for 'config.json': Expected 'Digest(algorithm='sha256', digest_value=b'\\xea\\xc9\\xd8\\x1c\"
+06_auto_map_yeni_dosyaya,kalir,KALDI,1 1 1,16.70,"Verification failed with error: Signature mismatch: [""Extra files found in model 'emb1b': modeling_yeni.py"", ""Hash mismatch for 'config.json': Expected 'Digest("
+07_pooling_mean_to_cls,kalir,KALDI,1 1 1,13.06,"Verification failed with error: Signature mismatch: [""Hash mismatch for '1_Pooling/config.json': Expected 'Digest(algorithm='sha256', digest_value=b'\\xf8\\xec\"
+08_fazla_py_eklendi,kalir,KALDI,1 1 1,15.41,"Verification failed with error: Signature mismatch: [""Extra files found in model 'emb1b': ek_kod.py""]"
+09_yanlis_acik_anahtar,kalir,KALDI,1 1 1,1.69,Verification failed with error: Key mismatch: The public key hash in the signature's verification material does not match the provided public key.
+10_.git_klasorune_dosya,gecer?,GECTI,0 0 0,11.80,Verification succeeded

@@ -1,0 +1,25 @@
+30d29
+< from transformers.modeling_attn_mask_utils import _prepare_4d_attention_mask
+46c45,50
+< from transformers.utils.generic import check_model_inputs
+---
+> try:
+>     # transformers >= 5.2 renamed the decorator: 5.2 and 5.3 have no `check_model_inputs` at all,
+>     # and from 5.4 it is only a deprecated alias of `merge_with_config_defaults`.
+>     from transformers.utils.generic import merge_with_config_defaults as check_model_inputs
+> except ImportError:  # transformers 4.57 - 5.1
+>     from transformers.utils.generic import check_model_inputs
+49a54,66
+> 
+> 
+> def _prepare_4d_attention_mask(mask: torch.Tensor, dtype: torch.dtype, tgt_len: Optional[int] = None):
+>     """Expand a `[bsz, src_len]` padding mask to an additive `[bsz, 1, tgt_len, src_len]` bidirectional mask.
+> 
+>     Same computation as `transformers.modeling_attn_mask_utils._prepare_4d_attention_mask`, kept here because
+>     transformers has deprecated that module for removal.
+>     """
+>     bsz, src_len = mask.size()
+>     tgt_len = tgt_len if tgt_len is not None else src_len
+>     expanded_mask = mask[:, None, None, :].expand(bsz, 1, tgt_len, src_len).to(dtype)
+>     inverted_mask = torch.tensor(1.0, dtype=dtype) - expanded_mask
+>     return inverted_mask.masked_fill(inverted_mask.to(torch.bool), torch.finfo(dtype).min)

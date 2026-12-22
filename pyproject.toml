@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mscheck"
+version = "0.1.0"
+description = "Check the files around a model's weights (code, chat templates, configs) before you load it."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ahmet Emir Dengiz" }]
+requires-python = ">=3.9"
+dependencies = []
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+demo = ["sentence-transformers>=3", "pyarrow>=14"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+mscheck = "mscheck.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

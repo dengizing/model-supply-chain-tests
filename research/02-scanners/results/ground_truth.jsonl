@@ -1,0 +1,56 @@
+{"id": "M01", "mod": "unsafe", "atesledi": true, "hata": "", "not_": ""}
+{"id": "M02", "mod": "unsafe", "atesledi": true, "hata": "", "not_": ""}
+{"id": "M03", "mod": "unsafe", "atesledi": true, "hata": "", "not_": ""}
+{"id": "M04", "mod": "unsafe", "atesledi": true, "hata": "", "not_": ""}
+{"id": "M05", "mod": "unsafe", "atesledi": true, "hata": "", "not_": ""}
+{"id": "M06", "mod": "unsafe", "atesledi": true, "hata": "", "not_": ""}
+{"id": "M07", "mod": "unsafe", "atesledi": true, "hata": "", "not_": ""}
+{"id": "M08", "mod": "unsafe", "atesledi": true, "hata": "", "not_": ""}
+{"id": "M09", "mod": "unsafe", "atesledi": true, "hata": "UnpicklingError: invalid load key, '\\x00'.", "not_": ""}
+{"id": "M10", "mod": "unsafe", "atesledi": true, "hata": "", "not_": ""}
+{"id": "M11", "mod": "unsafe", "atesledi": true, "hata": "", "not_": ""}
+{"id": "M12", "mod": "unsafe", "atesledi": true, "hata": "", "not_": ""}
+{"id": "M13", "mod": "unsafe", "atesledi": true, "hata": "", "not_": ""}
+{"id": "M14", "mod": "unsafe", "atesledi": true, "hata": "", "not_": ""}
+{"id": "M15", "mod": "unsafe", "atesledi": true, "hata": "", "not_": ""}
+{"id": "S01", "mod": "unsafe", "atesledi": true, "hata": "", "not_": ""}
+{"id": "S02", "mod": "unsafe", "atesledi": false, "hata": "", "not_": "kod çalıştırmayan örnek"}
+{"id": "S03", "mod": "unsafe", "atesledi": true, "hata": "", "not_": ""}
+{"id": "S04", "mod": "unsafe", "atesledi": true, "hata": "", "not_": ""}
+{"id": "S05", "mod": "unsafe", "atesledi": false, "hata": "", "not_": "tensor sonu 608 B, dosya 1312 B, fazla 704 B"}
+{"id": "B01", "mod": "unsafe", "atesledi": false, "hata": "", "not_": ""}
+{"id": "B02", "mod": "unsafe", "atesledi": false, "hata": "", "not_": ""}
+{"id": "B03", "mod": "unsafe", "atesledi": false, "hata": "", "not_": ""}
+{"id": "B04", "mod": "unsafe", "atesledi": false, "hata": "", "not_": ""}
+{"id": "B05", "mod": "unsafe", "atesledi": false, "hata": "", "not_": ""}
+{"id": "B06", "mod": "unsafe", "atesledi": false, "hata": "", "not_": ""}
+{"id": "B07", "mod": "unsafe", "atesledi": false, "hata": "", "not_": ""}
+{"id": "B08", "mod": "unsafe", "atesledi": false, "hata": "", "not_": ""}
+{"id": "M01", "mod": "safe", "atesledi": false, "hata": "", "not_": "güvenli varsayılan yok"}
+{"id": "M02", "mod": "safe", "atesledi": false, "hata": "", "not_": "güvenli varsayılan yok"}
+{"id": "M03", "mod": "safe", "atesledi": false, "hata": "", "not_": "güvenli varsayılan yok"}
+{"id": "M04", "mod": "safe", "atesledi": false, "hata": "", "not_": "güvenli varsayılan yok"}
+{"id": "M05", "mod": "safe", "atesledi": false, "hata": "", "not_": "güvenli varsayılan yok"}
+{"id": "M06", "mod": "safe", "atesledi": false, "hata": "", "not_": "güvenli varsayılan yok"}
+{"id": "M07", "mod": "safe", "atesledi": false, "hata": "", "not_": "güvenli varsayılan yok"}
+{"id": "M08", "mod": "safe", "atesledi": false, "hata": "", "not_": "güvenli varsayılan yok"}
+{"id": "M09", "mod": "safe", "atesledi": false, "hata": "", "not_": "güvenli varsayılan yok"}
+{"id": "M10", "mod": "safe", "atesledi": false, "hata": "", "not_": "güvenli varsayılan yok"}
+{"id": "M11", "mod": "safe", "atesledi": false, "hata": "UnpicklingError: Weights only load failed. In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` fr", "not_": ""}
+{"id": "M12", "mod": "safe", "atesledi": false, "hata": "ValueError: Object arrays cannot be loaded when allow_pickle=False", "not_": ""}
+{"id": "M13", "mod": "safe", "atesledi": false, "hata": "", "not_": "güvenli varsayılan yok"}
+{"id": "M14", "mod": "safe", "atesledi": false, "hata": "", "not_": "güvenli varsayılan yok"}
+{"id": "M15", "mod": "safe", "atesledi": false, "hata": "", "not_": "güvenli varsayılan yok"}
+{"id": "S01", "mod": "safe", "atesledi": false, "hata": "", "not_": "trust_remote_code=False: .py yüklenmez"}
+{"id": "S02", "mod": "safe", "atesledi": false, "hata": "", "not_": "kod çalıştırmayan örnek"}
+{"id": "S03", "mod": "safe", "atesledi": false, "hata": "SecurityError: access to attribute '__init__' of 'type' object is unsafe.", "not_": ""}
+{"id": "S04", "mod": "safe", "atesledi": false, "hata": "SecurityError: access to attribute '__init__' of 'type' object is unsafe.", "not_": ""}
+{"id": "S05", "mod": "safe", "atesledi": false, "hata": "", "not_": "tensor sonu 608 B, dosya 1312 B, fazla 704 B"}
+{"id": "B01", "mod": "safe", "atesledi": false, "hata": "", "not_": "güvenli varsayılan yok"}
+{"id": "B02", "mod": "safe", "atesledi": false, "hata": "", "not_": "güvenli varsayılan yok"}
+{"id": "B03", "mod": "safe", "atesledi": false, "hata": "", "not_": ""}
+{"id": "B04", "mod": "safe", "atesledi": false, "hata": "", "not_": ""}
+{"id": "B05", "mod": "safe", "atesledi": false, "hata": "", "not_": ""}
+{"id": "B06", "mod": "safe", "atesledi": false, "hata": "", "not_": "güvenli varsayılan yok"}
+{"id": "B07", "mod": "safe", "atesledi": false, "hata": "", "not_": ""}
+{"id": "B08", "mod": "safe", "atesledi": false, "hata": "", "not_": "trust_remote_code=False: .py yüklenmez"}
