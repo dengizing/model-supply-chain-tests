@@ -9,7 +9,7 @@ description = "Check the files around a model's weights (code, chat templates, c
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Ahmet Emir Dengiz" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = []
 classifiers = [
   "Programming Language :: Python :: 3",
